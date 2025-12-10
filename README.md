@@ -31,7 +31,19 @@ java -jar mmproxy-server.jar 7777 admin123
 java -jar mmproxy-client.jar 
 java -jar mmproxy-client.jar 192.168.202.1 7777 admin123 1080
 ```
+#### 4 测试
 
+```shell script
+# 测试HTTP代理
+curl -x http://127.0.0.1:1080 http://www.baidu.com
+
+# 测试HTTPS代理
+curl -x http://127.0.0.1:1080 https://www.baidu.com
+
+# 测试SOCKS5代理
+curl --socks5 127.0.0.1:1080 http://www.baidu.com
+
+```
 
 ### For Developer
 项目打包
